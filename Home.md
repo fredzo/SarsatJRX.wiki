@@ -16,10 +16,10 @@ Check the [[Hardware Setup]] page for instructions on how to connect your Sarsat
 This page also describes different parts of you decoder.
 
 ### Configuration
-The [Configuration] page will guide you through the basic configuration of the decoder.
+The [[Configuration]] page will guide you through the basic configuration of the decoder.
 
 ### Main screen
-The [Main Screen] page describes the information available on SarsatJRX's main screen.
+The [[Main Screen]] page describes the information available on SarsatJRX's main screen.
 
 ### Connecting SarsatJRXApp
 Once your SarsatJRX decoder is up and running, you may want ton connect it to SarsatJRXApp for easier communication with your phone.
