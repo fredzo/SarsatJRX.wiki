@@ -1,4 +1,4 @@
-## _[[Version Française|fr/Home]]_
+## _[Version Française](fr/Home)_
 
 # **_SarsatJRX_** Beacon Decoder documentation
 This Wiki stores the documentation of F4JRX's SarsatJRX Beacon Decoder.
