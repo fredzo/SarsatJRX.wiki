@@ -1,0 +1,31 @@
+name: Crowdin Download (Wiki)
+
+on:
+  workflow_dispatch:  # déclenchement manuel uniquement
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Wiki
+        uses: actions/checkout@v3
+
+      - name: Install Crowdin CLI
+        run: npm install -g @crowdin/cli
+
+      - name: Download Translations from Crowdin
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_API_TOKEN: ${{ secrets.CROWDIN_API_TOKEN }}
+        run: |
+          crowdin download --verbose
+          echo "✅ Traductions téléchargées depuis Crowdin."
+
+      - name: Commit and Push Translations
+        run: |
+          git config --global user.email "actions@github.com"
+          git config --global user.name "GitHub Actions"
+          git add .
+          git commit -m "⬇️ Sync translations from Crowdin" || echo "No changes to commit"
+          git push
