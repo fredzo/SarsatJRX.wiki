@@ -55,6 +55,9 @@ Provides a structured complete view of the **decoded frame metadata**, including
 
 The header is visible at the top of all screens and provides real-time system indicators.
 
+<img width="432" height="55" alt="image" src="https://github.com/user-attachments/assets/ea2a536f-afc7-45c9-8cd6-09ce433dc579" />
+
+
 | Element | Description |
 |----------|--------------|
 | 🕒 **Clock** | Displays the current local time. |
@@ -69,6 +72,8 @@ The header is visible at the top of all screens and provides real-time system in
 
 The footer provides **frame navigation** and **status timing**.
 
+<img width="435" height="66" alt="image" src="https://github.com/user-attachments/assets/b15b86a9-6405-42e9-85f9-b8883e239c64" />
+
 | Element | Description |
 |----------|--------------|
 | ⬅️ / ➡️ **Previous / Next buttons** | Navigate between stored frames. |
@@ -81,6 +86,19 @@ The footer provides **frame navigation** and **status timing**.
 ## ⚙️ Settings Screen
 
 Accessible from bottom-left gear icon shortcut, the **Settings screen** is divided into several functional sections.
+
+<span>&nbsp;
+<img width="648" height="1440" alt="image" src="https://github.com/user-attachments/assets/074b84e5-823b-4f0e-bd3c-dd2d0707f644" />
+&nbsp;</span>
+<span>&nbsp;
+<img width="648" height="1440" alt="image" src="https://github.com/user-attachments/assets/372658ea-577e-471a-b8d5-7ab728b9abb8" />
+&nbsp;</span>
+<span>&nbsp;
+<img width="648" height="1440" alt="image" src="https://github.com/user-attachments/assets/3b604e02-b008-4a18-a634-d6168110ef7e" />
+&nbsp;</span>
+<span>&nbsp;
+<img width="648" height="1440" alt="image" src="https://github.com/user-attachments/assets/1da73623-ad24-4b66-9837-1a5de4e5e6f4" />
+&nbsp;</span>
 
 ---
 
