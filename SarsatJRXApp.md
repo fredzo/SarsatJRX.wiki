@@ -88,16 +88,16 @@ The footer provides **frame navigation** and **status timing**.
 Accessible from bottom-left gear icon shortcut, the **Settings screen** is divided into several functional sections.
 
 <span>
-<img width="25%" alt="image" src="https://github.com/user-attachments/assets/074b84e5-823b-4f0e-bd3c-dd2d0707f644" />
-&nbsp;</span>
-<span>&nbsp;
-<img width="25%" alt="image" src="https://github.com/user-attachments/assets/372658ea-577e-471a-b8d5-7ab728b9abb8" />
+<img width="23%" alt="image" src="https://github.com/user-attachments/assets/074b84e5-823b-4f0e-bd3c-dd2d0707f644" />
 &nbsp;</span>
 <span>
-<img width="25%" alt="image" src="https://github.com/user-attachments/assets/3b604e02-b008-4a18-a634-d6168110ef7e" />
+<img width="23%" alt="image" src="https://github.com/user-attachments/assets/372658ea-577e-471a-b8d5-7ab728b9abb8" />
 &nbsp;</span>
 <span>
-<img width="25%" alt="image" src="https://github.com/user-attachments/assets/1da73623-ad24-4b66-9837-1a5de4e5e6f4" />
+<img width="23%" alt="image" src="https://github.com/user-attachments/assets/3b604e02-b008-4a18-a634-d6168110ef7e" />
+&nbsp;</span>
+<span>
+<img width="23%" alt="image" src="https://github.com/user-attachments/assets/1da73623-ad24-4b66-9837-1a5de4e5e6f4" />
 </span>
 
 ---
