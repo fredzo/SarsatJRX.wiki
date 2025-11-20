@@ -23,11 +23,26 @@ The [[Configuration]] page will guide you through the basic configuration of the
 ### Main Screen
 The [[main screen section|User-Interface#%EF%B8%8F-main-screen-overview]] of the [[User Interface ]] page describes the different information available on SarsatJRX's display.
 
+### Direction Finding
+Once a frame has been captured by SarsatJRX decoder, if the beacon provided GPS coordinates, those coordinates can ben transferred to a mobile phone for direction finding.
+This can be easily done by scanning the QR code on the Map tab of the main screen or by connecting the [[SarsatJRXApp]] to the decoder.
+
 ### Connecting SarsatJRXApp
 Once your SarsatJRX decoder is up and running, you may want ton connect it to SarsatJRXApp for easier communication with your phone.
 Check the [[SarsatJRXApp]] connection page for instructions on how to connect the app to the decoder.
 
+## Battery Management
+Procedure for battery recharge is explained in the [[Battery Management]] page.
+
+## Frame Countdown
+SarsatJRX decoder provides a frame countdown feature that can help tracking COSAPAS/SARSAT frames.
+Those frames are transmitted by beacons every 50 seconds.
+
+## Test Frames
+
+
 ## Settings
 There are various parameters that can be adjusted in SarsatJRX decoder.
 Check the [[Settings]] page for more details.
+
 
