@@ -39,7 +39,10 @@ SarsatJRX decoder provides a frame countdown feature that can help tracking COSA
 Those frames are transmitted by beacons every 50 seconds.
 
 ## Test Frames
-
+SarsatJRX decoder has onboard test frames available for testing purpose.
+Those frames can be simulated by long-pressing the `SarsatJRX` label in the header bar.
+Each long-press will trigger the next test frame. The list of available test frames can be found in [[Samples.cpp file|https://github.com/fredzo/SarsatJRX/blob/main/SarsatJRX-code/src/Samples.cpp]].
+Please not that test frames are not activated by default, there is a dedicated settings in the [[radio Settings menu|Settings]].
 
 ## Settings
 There are various parameters that can be adjusted in SarsatJRX decoder.
